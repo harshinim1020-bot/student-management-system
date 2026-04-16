@@ -1,2 +1,23 @@
-# student-management-system
-A Student Management System developed using Python and SQLite to manage student records.
+# Student Management System
+
+## Description
+This project is a Student Management System developed using Python and SQLite. It helps to manage student records efficiently.
+
+## Features
+- Add Student
+- View Students
+- Search Student
+- Update Student
+- Delete Student
+
+## Technologies Used
+- Python
+- SQLite
+
+## How to Run
+1. Install Python or use Pydroid 3 / Replit
+2. Run the file:
+   python main.py
+
+## Output
+(Add screenshot here)
