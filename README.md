@@ -20,4 +20,4 @@ This project is a Student Management System developed using Python and SQLite. I
    python main.py
 
 ## Output
-(Add screenshot here)
+![Output](IMG_20260416_215529_448.jpg)
